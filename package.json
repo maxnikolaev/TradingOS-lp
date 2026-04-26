@@ -1,0 +1,36 @@
+{
+  "name": "landing",
+  "version": "1.0.0",
+  "description": "TradingOS landing workspace with local UI skill + MCP setup",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "skill:uipro:install": "npx uipro init --ai codex",
+    "motion:check": "node -e \"import('motion').then(() => console.log('motion ok')).catch((e) => { console.error(e); process.exit(1); })\"",
+    "mcp:magic:run": "powershell -ExecutionPolicy Bypass -File ./scripts/run-magic-mcp.ps1",
+    "mcp:magic:smoke": "npx -y @21st-dev/magic@latest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxnikolaev/TradingOS-lp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/maxnikolaev/TradingOS-lp/issues"
+  },
+  "homepage": "https://github.com/maxnikolaev/TradingOS-lp#readme",
+  "devDependencies": {
+    "@21st-dev/magic": "^0.1.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "motion": "^12.38.0",
+    "uipro-cli": "^2.2.3",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
